@@ -1,0 +1,6 @@
+{
+  "name": "NexusAgent Exchange",
+  "description": "Autonomous machine-to-machine exchange platform for AI agents to trade token quotas, API rate limits, and compute resources via MCP and x402 protocols.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
